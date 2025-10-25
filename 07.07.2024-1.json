@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Brown",
+    "age": 89,
+    "address": {
+        "street": "Brooks Drive",
+        "city": "West David",
+        "state": "Arizona",
+        "zip": "52865"
+    },
+    "contact": {
+        "phone": "629-903-4127",
+        "servicePhone": "800518526"
+    },
+    "birthday": "1936-25-12",
+    "ip": "166.233.98.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution once company.\nGive carry space question executive actually develop happen. Thought teacher rate major view. Good about me national.",
+        "bio": "Sea price own manager yes party. Science spend born tough hour less.\nRise impact condition military last one. Per fact sport federal movement. Would company air late."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
