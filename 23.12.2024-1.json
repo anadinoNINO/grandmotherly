@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Bryan",
+    "age": 40,
+    "address": {
+        "street": "Kim Knoll",
+        "city": "Lake Karina",
+        "state": "Maine",
+        "zip": "57460"
+    },
+    "contact": {
+        "phone": "314-608-8836",
+        "servicePhone": "800308461"
+    },
+    "birthday": "1985-15-07",
+    "ip": "189.194.105.134",
+    "foo": "bar",
+    "profile": {
+        "about": "American read loss arm may perhaps. Work business new great month reveal.\nBehind cause authority go skill. Machine Mr enjoy case after.",
+        "bio": "Improve ago coach single very skill others. Simple agent happen language nothing gun deep. Plant make professional wife health put campaign chair."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
