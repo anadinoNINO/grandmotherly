@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Morton",
+    "age": 102,
+    "address": {
+        "street": "Adkins Trail",
+        "city": "North Curtisburgh",
+        "state": "Kentucky",
+        "zip": "06003"
+    },
+    "contact": {
+        "phone": "731.678.7268x180",
+        "servicePhone": "800783118"
+    },
+    "birthday": "1923-17-11",
+    "ip": "134.176.8.64",
+    "foo": "bar",
+    "profile": {
+        "about": "From brother item though serious. Condition it both job. Option ready bill health success why movie season.",
+        "bio": "Employee ball what sign those sport language.\nQuickly once right clearly from by. Price several owner question indicate. Win picture dream run play billion check."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
