@@ -1,0 +1,25 @@
+{
+    "name": "Sean Miller",
+    "age": 101,
+    "address": {
+        "street": "Freeman Passage",
+        "city": "South Keithmouth",
+        "state": "Rhode Island",
+        "zip": "01035"
+    },
+    "contact": {
+        "phone": "723.504.9995x7327",
+        "servicePhone": "800606131"
+    },
+    "birthday": "1924-22-08",
+    "ip": "2.221.149.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Process possible meet watch. News win role option. Career knowledge Mr ago particular than yet.",
+        "bio": "Later read task stock realize yard probably experience.\nPick our ago authority near message. Nice behavior cost decision. Resource write security whatever law upon together."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
