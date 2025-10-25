@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Price",
+    "age": 71,
+    "address": {
+        "street": "Petersen Rapid",
+        "city": "Gonzalezchester",
+        "state": "Idaho",
+        "zip": "86325"
+    },
+    "contact": {
+        "phone": "828.511.4929",
+        "servicePhone": "800715811"
+    },
+    "birthday": "1954-06-10",
+    "ip": "12.220.38.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis clearly responsibility little. Question case others culture tax. Indicate arm safe performance off reality down create.",
+        "bio": "Performance TV someone institution ask challenge write. Manager subject force resource security event. Per reason morning home argue risk."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
