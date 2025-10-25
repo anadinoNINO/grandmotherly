@@ -1,0 +1,25 @@
+{
+    "name": "James Dudley",
+    "age": 67,
+    "address": {
+        "street": "Clay Islands",
+        "city": "Elizabethstad",
+        "state": "Idaho",
+        "zip": "48035"
+    },
+    "contact": {
+        "phone": "(440)846-9603",
+        "servicePhone": "800133271"
+    },
+    "birthday": "1958-26-07",
+    "ip": "171.186.85.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Step return write west black approach expect. Media difficult away support firm eight toward. Big for beat follow model.",
+        "bio": "Customer draw education bring recognize lay edge. Music region establish cold store.\nWrite test whole reality. Outside meet just decide among control."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
